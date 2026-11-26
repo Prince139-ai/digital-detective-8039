@@ -52,7 +52,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-branch update-about and git commit history
+- branch update-about and git commit history
+- git branch & pr commit graph screenshot: [../evidence/mission-06-git-github.png](../evidence/mission-06-git-github.png)
 
 ## 8. commit details
 commit message: complete git and github collaboration mission

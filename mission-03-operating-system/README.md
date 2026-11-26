@@ -55,7 +55,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-system inspection notes and permission details in this readme
+- system inspection notes and permission details in this readme
+- os inspection screenshot: [../evidence/mission-03-operating-system.png](../evidence/mission-03-operating-system.png)
 
 ## 8. commit details
 commit message: document operating system and file management

@@ -57,7 +57,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-terminal-practice folder containing notes.txt and notes_renamed.txt
+- terminal-practice folder containing notes.txt and notes_renamed.txt
+- terminal operations screenshot: [../evidence/mission-02-terminal.png](../evidence/mission-02-terminal.png)
 
 ## 8. commit details
 commit message: complete terminal and file management mission

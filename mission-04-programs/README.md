@@ -40,7 +40,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-hello.py in this folder
+- hello.py in this folder
+- python execution screenshot: [../evidence/mission-04-programs.png](../evidence/mission-04-programs.png)
 
 ## 8. commit details
 commit message: compare compilers and interpreters

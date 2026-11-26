@@ -32,6 +32,7 @@ each mission was completed and committed separately in sequential order
 - [mission 6 - git and github](mission-06-git-github/README.md)
 - [mission 7 - networking](mission-07-networking/README.md)
 - [mission 8 - final report](mission-08-final-report/README.md)
+- [evidence gallery](evidence/README.md)
 
 ## my learning
 - learned how data moves from input to processing, output, and storage in the ipos model

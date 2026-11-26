@@ -51,7 +51,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-network notes in this readme
+- network notes in this readme
+- network connectivity & dns screenshot: [../evidence/mission-07-networking.png](../evidence/mission-07-networking.png)
 
 ## 8. commit details
 commit message: explain networking concepts and website communication

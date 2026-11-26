@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 374" width="1168" height="374">
+  <rect width="1168" height="374" rx="8" fill="#1e1e2e"/>
+  <rect width="1168" height="34" rx="8" fill="#181825"/>
+  <circle cx="18" cy="17" r="5" fill="#f38ba8"/>
+  <circle cx="34" cy="17" r="5" fill="#f9e2af"/>
+  <circle cx="50" cy="17" r="5" fill="#a6e3a1"/>
+  <text x="584" y="22" fill="#a6adc8" font-family="monospace" font-size="12" text-anchor="middle">Terminal — Mission 06: Git Branching, Pull Requests & History</text>
+  <g font-family="monospace" font-size="13" xml:space="preserve">
+    <text x="24" y="58" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ git branch -a</text><text x="24" y="78" fill="#a6e3a1">* main</text><text x="24" y="98" fill="#cba6f7">  update-about</text><text x="24" y="118" fill="#6c7086">  remotes/origin/main</text><text x="24" y="138" fill="#6c7086">  remotes/origin/update-about</text><text x="24" y="158" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ git log --graph --oneline -n 6</text><text x="24" y="178" fill="#cdd6f4">* 806cb27 update path example in mission 3 readme</text><text x="24" y="198" fill="#cdd6f4">* fc47451 complete final report and verify assignment submission</text><text x="24" y="218" fill="#cdd6f4">* d1fa92e explain networking concepts and website communication</text><text x="24" y="238" fill="#cdd6f4">* 24d0ccd complete git and github collaboration mission</text><text x="24" y="258" fill="#f9e2af">*   483cd75 merge pull request #1 from update-about into main</text><text x="24" y="278" fill="#f9e2af">|\  </text><text x="24" y="298" fill="#cba6f7">| * cc26d0a add my learning section to root readme</text><text x="24" y="318" fill="#f9e2af">|/  </text><text x="24" y="338" fill="#cdd6f4">* b391602 build number converter and practise data representation</text>
+  </g>
+</svg>

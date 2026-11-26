@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1552 374" width="1552" height="374">
+  <rect width="1552" height="374" rx="8" fill="#1e1e2e"/>
+  <rect width="1552" height="34" rx="8" fill="#181825"/>
+  <circle cx="18" cy="17" r="5" fill="#f38ba8"/>
+  <circle cx="34" cy="17" r="5" fill="#f9e2af"/>
+  <circle cx="50" cy="17" r="5" fill="#a6e3a1"/>
+  <text x="776" y="22" fill="#a6adc8" font-family="monospace" font-size="12" text-anchor="middle">Terminal — Mission 03: OS Inspection, Processes & Permissions</text>
+  <g font-family="monospace" font-size="13" xml:space="preserve">
+    <text x="24" y="58" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ uname -srm</text><text x="24" y="78" fill="#cdd6f4">Darwin 24.0.0 arm64</text><text x="24" y="98" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ whoami</text><text x="24" y="118" fill="#f38ba8">[redacted]</text><text x="24" y="138" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ df -h /</text><text x="24" y="158" fill="#cdd6f4">Filesystem       Size   Used  Avail Capacity iused      ifree %Iused  Mounted on</text><text x="24" y="178" fill="#cdd6f4">/dev/disk3s1s1  460Gi  [redacted]Gi  [redacted]Gi   [redacted]% [redacted] [redacted]   --   /</text><text x="24" y="198" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ ps -eo pid,ppid,%cpu,command | head -n 5</text><text x="24" y="218" fill="#cdd6f4">  PID  PPID  %CPU COMMAND</text><text x="24" y="238" fill="#cdd6f4">    1     0   0.0 /sbin/launchd</text><text x="24" y="258" fill="#cdd6f4">  412     1   0.1 /System/Library/CoreServices/WindowServer -display_capture_host</text><text x="24" y="278" fill="#cdd6f4"> 2481  2480   0.0 -zsh</text><text x="24" y="298" fill="#cdd6f4"> 5120  2481   0.0 python3</text><text x="24" y="318" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ ls -l mission-04-programs/hello.py</text><text x="24" y="338" fill="#cdd6f4">-rw-r--r--  1 [redacted]  staff  27 Nov 15 23:09 mission-04-programs/hello.py</text>
+  </g>
+</svg>

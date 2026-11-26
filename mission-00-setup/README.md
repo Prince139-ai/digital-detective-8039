@@ -40,7 +40,8 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-mission folders and readme files
+- mission folders and readme files
+- terminal setup screenshot: [../evidence/mission-00-setup.png](../evidence/mission-00-setup.png)
 
 ## 8. commit details
 commit message: set up digital detective mission structure

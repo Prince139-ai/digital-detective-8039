@@ -44,7 +44,9 @@ no major difficulties
 not applicable
 
 ## 7. evidence / files
-all mission folders and root readme
+- all mission folders and root readme
+- final evidence gallery: [../evidence/README.md](../evidence/README.md)
+- final verification screenshot: [../evidence/mission-08-final-report.png](../evidence/mission-08-final-report.png)
 
 ## 8. commit details
 commit message: complete final report and verify assignment submission

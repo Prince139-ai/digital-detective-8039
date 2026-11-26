@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1216 434" width="1216" height="434">
+  <rect width="1216" height="434" rx="8" fill="#1e1e2e"/>
+  <rect width="1216" height="34" rx="8" fill="#181825"/>
+  <circle cx="18" cy="17" r="5" fill="#f38ba8"/>
+  <circle cx="34" cy="17" r="5" fill="#f9e2af"/>
+  <circle cx="50" cy="17" r="5" fill="#a6e3a1"/>
+  <text x="608" y="22" fill="#a6adc8" font-family="monospace" font-size="12" text-anchor="middle">Terminal — Mission 00: Environment & Workspace Setup</text>
+  <g font-family="monospace" font-size="13" xml:space="preserve">
+    <text x="24" y="58" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ python3 --version</text><text x="24" y="78" fill="#cdd6f4">Python 3.9.6</text><text x="24" y="98" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ git --version</text><text x="24" y="118" fill="#cdd6f4">git version 2.55.0</text><text x="24" y="138" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ ls -la</text><text x="24" y="158" fill="#cdd6f4">total 8</text><text x="24" y="178" fill="#cdd6f4">drwxr-xr-x  15 user  staff   480 Nov 15 23:13 .</text><text x="24" y="198" fill="#cdd6f4">-rw-r--r--   1 user  staff  2293 Nov 15 23:15 README.md</text><text x="24" y="218" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 evidence</text><text x="24" y="238" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-00-setup</text><text x="24" y="258" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-01-computer-basics</text><text x="24" y="278" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-02-terminal</text><text x="24" y="298" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-03-operating-system</text><text x="24" y="318" fill="#cdd6f4">drwxr-xr-x   4 user  staff   128 Nov 15 23:09 mission-04-programs</text><text x="24" y="338" fill="#cdd6f4">drwxr-xr-x   4 user  staff   128 Nov 15 23:09 mission-05-numbers-data</text><text x="24" y="358" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-06-git-github</text><text x="24" y="378" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-07-networking</text><text x="24" y="398" fill="#cdd6f4">drwxr-xr-x   3 user  staff    96 Nov 15 23:09 mission-08-final-report</text>
+  </g>
+</svg>

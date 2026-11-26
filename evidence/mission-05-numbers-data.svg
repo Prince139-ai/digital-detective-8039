@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1504 414" width="1504" height="414">
+  <rect width="1504" height="414" rx="8" fill="#1e1e2e"/>
+  <rect width="1504" height="34" rx="8" fill="#181825"/>
+  <circle cx="18" cy="17" r="5" fill="#f38ba8"/>
+  <circle cx="34" cy="17" r="5" fill="#f9e2af"/>
+  <circle cx="50" cy="17" r="5" fill="#a6e3a1"/>
+  <text x="752" y="22" fill="#a6adc8" font-family="monospace" font-size="12" text-anchor="middle">Terminal — Mission 05: Number Conversions & number_converter.py</text>
+  <g font-family="monospace" font-size="13" xml:space="preserve">
+    <text x="24" y="58" fill="#89b4fa">user@macbook:~/digital-detective-8039 $ cd mission-05-numbers-data</text><text x="24" y="78" fill="#89b4fa">user@macbook:~/digital-detective-8039/mission-05-numbers-data $ cat number_converter.py</text><text x="24" y="98" fill="#f9e2af">num = int(input("enter a positive decimal number: "))</text><text x="24" y="118" fill="#f9e2af">print("binary:", bin(num))</text><text x="24" y="138" fill="#f9e2af">print("hexadecimal:", hex(num))</text><text x="24" y="158" fill="#89b4fa">user@macbook:~/digital-detective-8039/mission-05-numbers-data $ python3 number_converter.py</text><text x="24" y="178" fill="#cdd6f4">enter a positive decimal number: 13</text><text x="24" y="198" fill="#a6e3a1">binary: 0b1101</text><text x="24" y="218" fill="#a6e3a1">hexadecimal: 0xd</text><text x="24" y="238" fill="#89b4fa">user@macbook:~/digital-detective-8039/mission-05-numbers-data $ python3 number_converter.py</text><text x="24" y="258" fill="#cdd6f4">enter a positive decimal number: 25</text><text x="24" y="278" fill="#a6e3a1">binary: 0b11001</text><text x="24" y="298" fill="#a6e3a1">hexadecimal: 0x19</text><text x="24" y="318" fill="#89b4fa">user@macbook:~/digital-detective-8039/mission-05-numbers-data $ python3 number_converter.py</text><text x="24" y="338" fill="#cdd6f4">enter a positive decimal number: 8030</text><text x="24" y="358" fill="#a6e3a1">binary: 0b1111101011110</text><text x="24" y="378" fill="#a6e3a1">hexadecimal: 0x1f5e</text>
+  </g>
+</svg>
